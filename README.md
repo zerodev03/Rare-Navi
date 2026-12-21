@@ -2,7 +2,8 @@
   <img src="./images/banner.png" alt="로드레어네비(RoadRare Navi) 배너" width="100%" />
 </div>
 
-# 🏥 로드레어네비(RoadRare Navi) 
+
+# 🏥 로드레어네비(RoadRare Navi) — 희귀질환(Rare)으로 가는 길(Road)의 길잡이(Navi)
 
 
 ## 🔗 바로가기 링크
