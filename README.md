@@ -1,6 +1,5 @@
-<!-- 메인 배너: 100% 대신 550~650px 정도로 -->
 <div align="center">
-  <img src="./images/banner.png" alt="로드레어네비(RoadRare Navi) 메인 배너" width="600" />
+  <img src="./images/banner.png" alt="로드레어네비(RoadRare Navi) 배너" width="100%" />
 </div>
 
 # 🏥 로드레어네비 (RoadRare Navi)
@@ -46,11 +45,6 @@
    - **골이형성증 보기**
    - **첫 진료 실전 가이드 보기**
 
-<!-- 일정 관리 카드: 380 대신 240~280px 정도로 -->
-<div align="center">
-  <img src="./images/schedule-card.png" alt="진료·검사·투약 일정 관리 안내" width="260" />
-</div>
-
 ---
 
 ## 📂 프로젝트 구조
@@ -62,4 +56,4 @@ RoadRare-Navi/
 ├── app.js              # 증상 매칭 및 UI 인터랙션 로직
 ├── diseases-data.js    # 희귀질환 20종 데이터
 ├── manifest.json       # PWA(앱 설치) 설정
-└── images/             # 배너, 로고 및 앱 아이콘 리소스
+└── images/             # 배너 및 앱 아이콘 리소스
