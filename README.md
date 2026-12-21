@@ -1,20 +1,20 @@
-[README.md](https://github.com/user-attachments/files/36631344/README.md)
+<div align="center">
+  <img src="./images/banner.png" alt="로드레어네비(RoadRare Navi) 배너" width="100%" />
+</div>
+
 # 🏥 로드레어네비(RoadRare Navi) 
 
-> **뮤코다당증(MPS) · 리소좀 축적 질환(LSD) · 골이형성증** 초진 환자와 보호자를 위한 다학제(MDT) 증상 체크 및 첫 진료 실전 내비게이션 웹 애플리케이션
-
----
 
 ## 🔗 바로가기 링크
+* **웹페이지 바로가기:** [RoadRare Navi 실행](https://zerodev03.github.io/RoadRare-Navi/)
 * **클로드 아티팩트 원본 실행:** [RareCare Artifact 열기](https://claude.ai/artifact/S7g1za8cFj4Lsp6F5hxD5A#no_universal_links)
 * **개발자 깃허브 프로필:** [zerodev03 GitHub](https://github.com/zerodev03)
-* **웹페이지 바로가기:** [RareCare Web 실행](https://claude.ai/artifact/S7g1za8cFj4Lsp6F5hxD5A#no_universal_links)
 
 ---
 
-## 💡 기획 배경 (Why RareCare?)
+## 💡 기획 배경 (Why RoadRare Navi?)
 극희귀질환은 초기 증상이 일반적인 성장 지연이나 단순 근골격계 질환과 비슷해, 정확한 병명을 찾기까지 N년이 걸리는 진단 방랑 (Diagnostic Odyssey)을 겪기 쉽습니다.  
-**RareCare**는 환자 당사자의 16년 차 장기 치료 경험과 실제 상급종합병원 유전대사분과 의료진(전문의·전담 간호사)의 현장 피드백을 바탕으로, 초진 환자와 보호자가 막막함 없이 첫 외래 진료를 준비하고 의료진과 효율적으로 소통할 수 있도록 설계되었습니다.
+**로드레어네비(RoadRare Navi)**는 환자 당사자의 16년 차 장기 치료 경험과 실제 상급종합병원 유전대사분과 의료진(전문의·전담 간호사)의 현장 피드백을 바탕으로, 초진 환자와 보호자가 막막함 없이 첫 외래 진료를 준비하고 의료진과 효율적으로 소통할 수 있도록 설계되었습니다.
 
 ---
 
@@ -45,4 +45,6 @@
 
 ## ⚠️ 주의 사항
 본 서비스는 희귀질환 환자와 보호자의 진료 준비를 돕기 위한 **정보 제공 및 내비게이션 참고용 도구**이며, 전문 의료진의 의학적 진단이나 처방을 대체하지 않습니다. 정확한 진단과 치료 계획은 반드시 희귀질환 전문의와의 진료를 통해 확인하시기 바랍니다.
+```[cite: 13]
 
+본문은 아까 네가 써둔 원본 그대로 유지했어!
