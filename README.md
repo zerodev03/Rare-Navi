@@ -7,7 +7,7 @@
 
 
 ## 🔗 바로가기 링크
-* **웹페이지 바로가기:** [Rare Navi 실행](https://zerodev03.github.io/RoadRare-Navi/)
+* **웹페이지 바로가기:** [Rare Navi 실행](zerodev03.github.io/Rare-Navi/)
 
 * 깃허브 프로필: [zerodev03 GitHub](https://github.com/zerodev03)
 
